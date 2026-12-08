@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tmp/
+
+preview.html
+1440.png
+390.png
+.env*
+.netlify/
